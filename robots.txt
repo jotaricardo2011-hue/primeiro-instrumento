@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /painel.html
+Sitemap: https://jotaricardo2011-hue.github.io/primeiro-instrumento/sitemap.xml

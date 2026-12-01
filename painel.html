@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Painel | Primeiro Instrumento</title>
+<meta name="description" content="Painel de links.">
+<link rel="canonical" href="https://jotaricardo2011-hue.github.io/primeiro-instrumento/painel.html">
+<meta name="robots" content="noindex,nofollow">
+<meta property="og:title" content="Painel | Primeiro Instrumento">
+<meta property="og:description" content="Painel de links.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://jotaricardo2011-hue.github.io/primeiro-instrumento/assets/fotos/violao.webp">
+<meta property="og:url" content="https://jotaricardo2011-hue.github.io/primeiro-instrumento/painel.html">
+<meta name="theme-color" content="#0e0c09">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body data-root="">
+<header class="topo">
+  <a class="logo" href=""><span class="logo-marca"><svg viewBox="0 0 64 64" aria-hidden="true"><path d="M40 6l6 6-14 14"/><path d="M44 4l4 4"/><circle cx="21" cy="43" r="12"/><circle cx="30" cy="32" r="8"/><circle cx="22" cy="42" r="3.5"/><path d="M14 50l4-4"/></svg></span><span>Primeiro<b>Instrumento</b></span></a>
+  <button class="menu-btn" aria-label="Abrir menu" aria-expanded="false">☰</button>
+  <nav class="menu"><a href="instrumentos/">Instrumentos</a><a href="calculadoras/">Calculadoras</a><a href="conceitos/">Conceitos</a><a href="marcas/">Marcas</a><a href="como-avaliamos.html">Como avaliamos</a></nav>
+</header>
+<main>
+
+<section class="pagina-topo"><h1>Painel de links</h1>
+<p class="lead">Cole aqui seus links de afiliado. As mudanças valem na hora <b>só neste navegador</b>, para você testar. Para valer no site para todo mundo, clique em <b>Baixar links.json</b> e envie o arquivo para o GitHub no lugar do antigo.</p></section>
+<section class="bloco painel">
+  <label class="campo">Tag de afiliado da Amazon (ex.: seunome-20)
+    <input id="pTag" type="text" placeholder="seunome-20" autocomplete="off"></label>
+  <p class="nota">Com a tag preenchida, todos os botões da Amazon sem link próprio já viram link de afiliado (busca do modelo com a sua tag).</p>
+  <div id="pLista"></div>
+  <div class="painel-acoes">
+    <button class="btn" id="pBaixar">Baixar links.json</button>
+    <button class="btn ghost" id="pLimpar">Descartar mudanças deste navegador</button>
+  </div>
+</section>
+<script type="application/json" id="modelos-painel">[{"id": "yamaha-c40", "nome": "Yamaha C40", "inst": "Violão"}, {"id": "giannini-n14-start", "nome": "Giannini Start N-14", "inst": "Violão"}, {"id": "di-giorgio-estudante-18", "nome": "Di Giorgio Estudante nº 18", "inst": "Violão"}, {"id": "yamaha-f310", "nome": "Yamaha F310", "inst": "Violão"}, {"id": "tagima-dallas", "nome": "Tagima Dallas", "inst": "Violão"}, {"id": "eagle-ve441", "nome": "Eagle VE441", "inst": "Violino"}, {"id": "vivace-mozart-mo44", "nome": "Vivace Mozart MO44", "inst": "Violino"}, {"id": "yamaha-v3ska", "nome": "Yamaha V3SKA", "inst": "Violino"}, {"id": "casio-ct-s300", "nome": "Casio CT-S300", "inst": "Teclado e piano digital"}, {"id": "yamaha-psr-e373", "nome": "Yamaha PSR-E373", "inst": "Teclado e piano digital"}, {"id": "casio-ct-x700", "nome": "Casio CT-X700", "inst": "Teclado e piano digital"}, {"id": "yamaha-p45", "nome": "Yamaha P-45", "inst": "Teclado e piano digital"}, {"id": "casio-cdp-s110", "nome": "Casio CDP-S110", "inst": "Teclado e piano digital"}, {"id": "yamaha-yas-280", "nome": "Yamaha YAS-280", "inst": "Saxofone (alto e tenor)"}, {"id": "jupiter-jas700", "nome": "Jupiter JAS700", "inst": "Saxofone (alto e tenor)"}, {"id": "eagle-sa500", "nome": "Eagle SA500", "inst": "Saxofone (alto e tenor)"}, {"id": "yamaha-yts-280", "nome": "Yamaha YTS-280", "inst": "Saxofone (alto e tenor)"}, {"id": "jupiter-jts700", "nome": "Jupiter JTS700", "inst": "Saxofone (alto e tenor)"}, {"id": "squier-affinity-stratocaster", "nome": "Squier Affinity Stratocaster", "inst": "Guitarra"}, {"id": "yamaha-pacifica-012", "nome": "Yamaha Pacifica 012", "inst": "Guitarra"}, {"id": "tagima-tg-500", "nome": "Tagima TG-500", "inst": "Guitarra"}, {"id": "epiphone-les-paul-special", "nome": "Epiphone Les Paul Special", "inst": "Guitarra"}, {"id": "squier-affinity-precision-bass-pj", "nome": "Squier Affinity Precision Bass PJ", "inst": "Contrabaixo (baixo elétrico)"}, {"id": "yamaha-trbx174", "nome": "Yamaha TRBX174", "inst": "Contrabaixo (baixo elétrico)"}, {"id": "ibanez-gsr200", "nome": "Ibanez GSR200", "inst": "Contrabaixo (baixo elétrico)"}, {"id": "tagima-tjb-4", "nome": "Tagima TJB-4", "inst": "Contrabaixo (baixo elétrico)"}, {"id": "yamaha-yfl-222", "nome": "Yamaha YFL-222", "inst": "Flauta transversal"}, {"id": "jupiter-jfl700", "nome": "Jupiter JFL700", "inst": "Flauta transversal"}, {"id": "yamaha-ycl-255", "nome": "Yamaha YCL-255", "inst": "Clarinete"}, {"id": "jupiter-jcl700", "nome": "Jupiter JCL700", "inst": "Clarinete"}, {"id": "buffet-crampon-prodige", "nome": "Buffet Crampon Prodige", "inst": "Clarinete"}, {"id": "yamaha-ytr-2330", "nome": "Yamaha YTR-2330", "inst": "Trompete"}, {"id": "jupiter-jtr700", "nome": "Jupiter JTR700", "inst": "Trompete"}, {"id": "eagle-tr504", "nome": "Eagle TR504", "inst": "Trompete"}, {"id": "yamaha-ysl-154", "nome": "Yamaha YSL-154", "inst": "Trombone"}, {"id": "jupiter-jtb700", "nome": "Jupiter JTB700", "inst": "Trombone"}, {"id": "yamaha-yhr-314ii", "nome": "Yamaha YHR-314II", "inst": "Trompa"}, {"id": "jupiter-jhr700", "nome": "Jupiter JHR700", "inst": "Trompa"}, {"id": "pearl-roadshow", "nome": "Pearl Roadshow", "inst": "Bateria"}, {"id": "tama-imperialstar", "nome": "Tama Imperialstar", "inst": "Bateria"}, {"id": "roland-td-02k", "nome": "Roland TD-02K", "inst": "Bateria"}, {"id": "alesis-nitro-mesh-kit", "nome": "Alesis Nitro Mesh Kit", "inst": "Bateria"}, {"id": "yamaha-dtx402k", "nome": "Yamaha DTX402K", "inst": "Bateria"}]</script>
+</main>
+<footer class="rodape">
+  <div class="rodape-in">
+    <p><b>Primeiro Instrumento</b>: O instrumento certo para começar, explicado por quem toca.</p>
+    <p class="aviso">Alguns links deste site são de afiliado: se você comprar por eles, ganhamos uma pequena comissão, sem custo a mais para você. Não mostramos preços porque eles mudam o tempo todo: confira sempre na loja. As características são gerais; confirme a ficha técnica do modelo na página da loja antes de comprar.</p>
+    <p class="rodape-links"><a href="como-avaliamos.html">Como avaliamos</a> · <a href="sitemap.xml">Mapa do site</a> · © 2026 Primeiro Instrumento</p>
+  </div>
+</footer>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
